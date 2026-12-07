@@ -2,4 +2,4 @@
 
 Android-App für Behördenpost: Briefe scannen, Fristen erkennen, Antworten schreiben.
 
-**Download:** unter [Releases](../../releases/latest) die Datei `Postklar.apk` laden und installieren.
+**Download (aktuelle Testversion 9):** [Postklar.apk](https://github.com/thomasstrunkeit6-droid/postklar/raw/main/Postklar.apk)
